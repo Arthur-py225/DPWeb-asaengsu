@@ -1,0 +1,84 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 320px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header {
+    background-color: #222222;
+    color: white;
+    padding: 15px;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 8px;
+}
+
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+.description {
+    color: #777777;
+    margin: 5px 0;
+}
+
+.location {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.social img {
+    width: 25px;
+    height: 25px;
+    margin: 0 5px;
+}
+
+.contact-button {
+    display: block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+.contact-button:hover {
+    background-color: #444444;
+}
